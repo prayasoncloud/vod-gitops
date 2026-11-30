@@ -1,0 +1,4 @@
+apiVersion: v2
+name: microservice
+description: Reusable chart for Node microservices
+version: 0.1.0

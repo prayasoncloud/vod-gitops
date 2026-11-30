@@ -1,0 +1,4 @@
+name: user
+replicas: 2
+image: prayasincloud/users-srv:v1
+port: 3001

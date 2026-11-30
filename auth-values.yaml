@@ -1,0 +1,4 @@
+name: auth
+replicas: 2
+image: prayasincloud/auth-srv:v1
+port: 3000
